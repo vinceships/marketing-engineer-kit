@@ -1,0 +1,13 @@
+{
+ "currency": "USD",
+ "max_live_ideas": 3,
+ "min_days_live": 14,
+ "max_spend_without_result": null,
+ "count_targets_from": "2026-12-01",
+ "_why": {
+  "max_live_ideas": "Three ideas in several places teach you more than nine ideas posted once. The code refuses a fourth.",
+  "min_days_live": "A post, email or page needs time before you judge it. Two weeks is a starting point, not a law.",
+  "max_spend_without_result": "null means no limit is set, so no ads yet. Put in the most you would pay without one result.",
+  "count_targets_from": "Results before this date do not count towards a target."
+ }
+}

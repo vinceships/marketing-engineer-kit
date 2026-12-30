@@ -1,0 +1,53 @@
+{
+ "all": [
+  {
+   "re": "\\b(guarantee[ds]?|100\\s?%)",
+   "why": "promises a guarantee",
+   "level": "block"
+  },
+  {
+   "re": "\\[(?!Name\\])[^\\]\\n(]{3,}\\](?!\\()",
+   "why": "unfilled placeholder",
+   "level": "block"
+  },
+  {
+   "re": "\\b(most|nearly all|the majority of|every)\\s+(\\w+\\s+)?(people|companies|teams|customers|buyers|marketers|businesses)\\b",
+   "why": "speaks for a whole market, with no source",
+   "level": "block",
+   "ok_with_source": true
+  },
+  {
+   "re": "works? with (all|any|every)\\b|fully compatible",
+   "why": "promises compatibility nobody has checked",
+   "level": "block"
+  },
+  {
+   "re": "\\b(cripple\\w*|devastat\\w*|catastroph\\w*|nightmare)\\b",
+   "why": "sells with fear",
+   "level": "block"
+  },
+  {
+   "re": "\\b(revolutionary|game[- ]?chang\\w+|cutting[- ]edge|world[- ]class|best[- ]in[- ]class|seamless(ly)?|unparalleled)\\b",
+   "why": "empty praise: say what it does instead",
+   "level": "warn"
+  }
+ ],
+ "example-app": [
+  {
+   "re": "(USD|EUR|CHF|GBP|€|£|\\$)\\s?\\d",
+   "why": "quotes a price: prices live on the pricing page only",
+   "level": "block"
+  },
+  {
+   "re": "\\b(diagnos\\w+|medical advice)\\b",
+   "why": "sounds like a medical claim",
+   "level": "block"
+  },
+  {
+   "re": "\\b(most|nearly all|the majority of|every)\\s+(\\w+\\s+)?(clinics|dentists|patients)\\b",
+   "why": "speaks for a whole market, with no source",
+   "level": "block",
+   "ok_with_source": true
+  }
+ ]
+}

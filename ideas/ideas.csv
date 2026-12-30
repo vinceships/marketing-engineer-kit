@@ -1,0 +1,3 @@
+id,product,name,status,person,quote,proof,offer,landing_page,owner,heard,provable,new,start,decide_by,target_metric,target_value,source,note
+ex-001,example-app,Empty chair,live,Clinic owner with two to six chairs,brain/quotes/ex-001.md,The clinic's own calendar counted for last month,A free count of last month's empty slots,https://example.com/empty-chair,You,2,5,3,2026-12-07,2027-01-18,qualified_leads,5,Made-up example,
+ex-002,example-app,Waiting list,proposed,Front desk lead,,,,,,,,,,,,,Made-up example,

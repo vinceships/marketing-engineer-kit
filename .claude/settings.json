@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": ["Bash(python3 me.py check:*)", "Bash(python3 me.py board:*)", "Bash(python3 me.py memo:*)", "Bash(python3 me.py link:*)", "Bash(python3 me.py ready:*)", "Bash(python3 me.py import:*)", "Bash(python3 -m unittest:*)"],
+    "deny": ["Read(./.env)", "Read(./secrets/**)"]
+  },
+  "hooks": {
+    "PreToolUse": [{"matcher": "mcp__.*|Bash|Write|Edit|NotebookEdit", "hooks": [{"type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/guard.py\""}]}],
+    "PostToolUse": [{"matcher": "Write|Edit", "hooks": [{"type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/guard.py\""}]}]
+  }
+}

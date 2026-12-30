@@ -1,0 +1,25 @@
+{
+ "example-app": {
+  "prefix": "ex",
+  "name": "Example App",
+  "sites": [
+   "example.com"
+  ],
+  "kpi": "qualified_leads",
+  "kpi_label": "Qualified leads",
+  "target": 5,
+  "target_by": "2027-02-15"
+ },
+ "company": {
+  "prefix": "co",
+  "name": "Company site",
+  "sites": [
+   "example.org"
+  ],
+  "shared": true,
+  "kpi": null,
+  "kpi_label": "Not defined",
+  "target": null,
+  "target_by": null
+ }
+}

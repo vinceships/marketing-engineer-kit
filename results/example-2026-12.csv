@@ -1,0 +1,5 @@
+date_from,date_to,product,idea,channel,metric,value,source,note
+2026-12-21,2026-12-27,example-app,,all,visits,140,made up,Visits without an ID
+2026-12-21,2026-12-27,example-app,ex-001,linkedin,visits,60,made up,Visits that carry ex-001
+2026-12-21,2026-12-27,example-app,ex-001,all,form_submits,4,made up,
+2026-12-21,2026-12-27,example-app,ex-001,all,qualified_leads,3,made up,Sales decided
